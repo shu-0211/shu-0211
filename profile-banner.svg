@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="192" viewBox="0 0 960 192" role="img" aria-labelledby="title">
+  <title id="title">shu-0211</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14283C"/>
+      <stop offset="1" stop-color="#213C54"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 H 0 V 28" fill="none" stroke="#A3BED1" stroke-opacity=".13"/>
+    </pattern>
+    <linearGradient id="gridFade">
+      <stop offset="36%" stop-color="black"/>
+      <stop offset="100%" stop-color="white"/>
+    </linearGradient>
+    <mask id="rightGrid">
+      <rect width="960" height="192" fill="url(#gridFade)"/>
+    </mask>
+    <clipPath id="frame">
+      <rect width="960" height="192" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="192" fill="url(#background)"/>
+    <rect width="960" height="192" fill="url(#grid)" mask="url(#rightGrid)"/>
+    <path d="M 681 134 H 734 L 774 94 H 836 L 873 57 H 935" fill="none" stroke="#759CB5" stroke-opacity=".52" stroke-width="1.5"/>
+    <path d="M 774 94 V 54 H 818 M 836 94 V 134 H 915" fill="none" stroke="#759CB5" stroke-opacity=".32"/>
+    <g fill="#A9D7ED">
+      <circle cx="734" cy="134" r="3"/>
+      <circle cx="774" cy="94" r="4"/>
+      <circle cx="836" cy="94" r="3"/>
+      <circle cx="873" cy="57" r="3"/>
+    </g>
+    <path d="M 71 63 H 112" stroke="#A9D7ED" stroke-width="3" stroke-linecap="round"/>
+    <text x="68" y="128" fill="#F4F8FB" font-family="Segoe UI, system-ui, sans-serif" font-size="54" font-weight="650">shu-0211</text>
+  </g>
+</svg>
