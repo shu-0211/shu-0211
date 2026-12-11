@@ -2,38 +2,63 @@
   <img src="./profile-banner.svg" alt="shu-0211" width="960">
 </p>
 
+<h1 align="center">Java · Spring Boot 백엔드 개발</h1>
+
 <p align="center">
-  Java 백엔드, React 프런트엔드, Python 머신러닝 실습을 기록합니다.
+  REST API 설계, JWT 인증·인가, 데이터베이스 연동을 중심으로 서비스 기능을 구현합니다.<br>
+  팀 프로젝트에서 회원 관리, 주차면 인식 결과 저장, PDF 기반 AI 기능을 개발했습니다.
 </p>
 
 <p align="center">
   <img alt="Java" src="https://img.shields.io/badge/Java-23395D?style=flat-square&amp;logo=openjdk&amp;logoColor=white">
+  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-23395D?style=flat-square&amp;logo=springboot&amp;logoColor=85D66F">
+  <img alt="Spring Data JPA" src="https://img.shields.io/badge/Spring_Data_JPA-23395D?style=flat-square">
   <img alt="MySQL" src="https://img.shields.io/badge/MySQL-23395D?style=flat-square&amp;logo=mysql&amp;logoColor=9CD6FF">
-  <img alt="React" src="https://img.shields.io/badge/React-23395D?style=flat-square&amp;logo=react&amp;logoColor=61DAFB">
-  <img alt="Python" src="https://img.shields.io/badge/Python-23395D?style=flat-square&amp;logo=python&amp;logoColor=FFD43B">
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-23395D?style=flat-square&amp;logo=fastapi&amp;logoColor=94E2D5">
 </p>
 
-## 프로젝트와 실습
+## 기술 스택과 역량
 
-### [주차 공간 인식 API · Python](https://github.com/shu-0211/Python)
+- **백엔드** · Java와 Spring Boot로 REST API를 설계하고, Spring MVC와 Spring Data JPA로 서버 기능을 구현합니다. JWT 인증·인가와 Redis를 활용한 토큰 관리 경험이 있습니다.
+- **데이터베이스** · MySQL 데이터 모델링, SQL 튜닝과 대량 데이터 처리 경험이 있습니다. JDBC·PL/SQL 기반 데이터 처리와 트랜잭션 관리가 가능하며, 데이터 분석·시각화 기초를 갖췄습니다.
+- **Python · AI** · Python과 FastAPI로 분석 API를 개발하고, OpenAI API와 LangChain을 활용해 AI 기능을 구현했습니다. CNN·NLP 모델 설계와 성능 개선, LLM 활용 경험이 있습니다.
+- **프론트엔드 연동** · React Hooks로 SPA 화면과 상태를 관리하고, Axios로 REST API를 연동합니다. HTML·CSS·JavaScript 기반 반응형 UI와 WebSocket 실시간 통신 구현 경험이 있습니다.
 
-이미지를 업로드하면 ONNX Runtime으로 YOLO 모델을 실행해 감지한 주차 공간 수를 반환하는 FastAPI 실습입니다. 같은 저장소에 PyTorch CNN과 리뷰 텍스트 분류 연습도 정리했습니다.
+## 주요 프로젝트
 
-[주차 공간 인식 코드 보기 →](https://github.com/shu-0211/Python/commit/534a1ff0a32d4fd87e26fc6ed8945eb18891d381)
+### 이음옥션 · 취약계층 생산품 온라인 경매 플랫폼
 
-### [카테고리·상품 화면 · React](https://github.com/shu-0211/2026-react)
+**2026.09–2026.10 · 4인 팀**
 
-React와 Vite로 구성한 프런트엔드 실습입니다. React Router로 페이지를 연결하고 Axios로 카테고리 등록·조회와 상품 목록 조회를 실습했습니다.
+- 회원가입·로그인과 회원 관리 기능을 풀스택으로 개발했습니다.
+- JWT 인증과 권한 관리, Redis를 활용한 토큰 재발급, 회원 아이디·이름의 AES 암복호화를 구현했습니다.
 
-[화면과 라우팅 코드 보기 →](https://github.com/shu-0211/2026-react/blob/main/src/example/practice/pr3/App.jsx)
+`Spring Boot` · `Spring Data JPA` · `MySQL` · `Redis` · `JWT` · `AES` · `React`
 
-### [Java·MySQL 연동 · 백엔드](https://github.com/shu-0211/backend)
+[프로젝트 저장소](https://github.com/kimdoodoo12/social-auction-platform)
 
-JDBC로 MySQL을 연결한 게시판 예제와 테이블 설계·재고 집계 쿼리 실습을 정리했습니다.
+### 차곡 · 영상 기반 주차장 통합 관리 시스템
 
-[게시판과 SQL 실습 코드 보기 →](https://github.com/shu-0211/backend/commit/d16de830b78b102379c55496f441a1abf56d6697)
+**2026.11–2026.12 · 4인 팀**
+
+- Spring Boot에서 FastAPI 주차면 인식 API를 연동하고, 인식된 주차면을 등록해 PostgreSQL에 저장하는 기능을 구현했습니다.
+- React 관리자 화면에서 주차면을 등록할 수 있도록 백엔드 API를 연동했습니다.
+
+`Spring Boot` · `Spring Data JPA` · `PostgreSQL` · `FastAPI` · `React`
+
+[백엔드 저장소](https://github.com/limjunhee/chagok_java) · [주차면 인식 연동](https://github.com/limjunhee/chagok_java/commit/6980a0165c6aa5100950d19c9d9747716e78c615) · [주차면 등록·저장](https://github.com/limjunhee/chagok_java/commit/b4152b30d93d15371f785e6ae0c35bc84c3861ad)
+
+### On Re:Learn · PDF 기반 AI 학습 서비스
+
+**2026.03–2026.06 · 2인 팀**
+
+- 풀스택 개발에 참여하며 Apache PDFBox로 PDF 텍스트를 추출하는 기능을 개발했습니다.
+- OpenAI API를 활용한 학습 자료 요약·퀴즈 생성 및 결과 검증 기능을 개발했습니다.
+
+`Spring Boot` · `MySQL` · `Apache PDFBox` · `OpenAI API` · `Supabase Storage` · `React`
+
+[백엔드 저장소](https://github.com/Tapple67/OnReLearn_back) · [프론트엔드 저장소](https://github.com/Tapple67/OnReLearn_front)
 
 ---
 
-[전체 저장소 보기 →](https://github.com/shu-0211?tab=repositories)
+[전체 저장소 보기](https://github.com/shu-0211?tab=repositories)
