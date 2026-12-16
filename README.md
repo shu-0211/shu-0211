@@ -1,31 +1,33 @@
 <p align="center">
-  <img src="./profile-banner.svg" alt="집념으로 문제를 추적하는 개발자" width="960" />
+  <img src="./profile-banner.svg" alt="Backend Developer" width="960" />
 </p>
+
+<h3 align="center">집념으로 문제를 추적하는 개발자, 서현욱입니다.</h3>
 
 ## 🛠 기술 스택
 
 <p align="center">
   <strong>백엔드 및 데이터베이스</strong><br /><br />
-  <img src="https://skillicons.dev/icons?i=java,spring,fastapi,mysql,postgres,redis" alt="Java, Spring Boot, FastAPI, MySQL, PostgreSQL, Redis" /><br />
-  <sub>Spring MVC · Spring Data JPA · JWT · JDBC · REST API · SQL · PL/SQL</sub>
+  <img src="https://skillicons.dev/icons?i=java,spring,fastapi,mysql,postgres,redis" alt="Java, Spring Boot, FastAPI, MySQL, PostgreSQL, Redis" />
 </p>
 
 <p align="center">
   <strong>프런트엔드</strong><br /><br />
-  <img src="https://skillicons.dev/icons?i=react,js,html,css" alt="React, JavaScript, HTML, CSS" /><br />
-  <sub>Axios · WebSocket</sub>
+  <img src="https://skillicons.dev/icons?i=react,js,html,css" alt="React, JavaScript, HTML, CSS" />
 </p>
 
 <p align="center">
   <strong>AI</strong><br /><br />
-  <img src="https://skillicons.dev/icons?i=py" alt="Python" /><br />
-  <sub>OpenAI API · LangChain · CNN · NLP · LLM</sub>
+  <img src="https://skillicons.dev/icons?i=py" alt="Python" />
 </p>
 
 <p align="center">
   <strong>인프라 및 협업</strong><br /><br />
-  <img src="https://skillicons.dev/icons?i=supabase,git,github" alt="Supabase, Git, GitHub" /><br />
-  <sub>Supabase Storage · Jira</sub>
+  <img src="https://skillicons.dev/icons?i=supabase,git,github" alt="Supabase, Git, GitHub" />
+</p>
+
+<p align="center">
+  <sub>+ Spring MVC · Spring Data JPA · JWT · JDBC · REST API · SQL · PL/SQL · Axios · WebSocket · OpenAI API · LangChain · CNN · NLP · LLM · Supabase Storage · Jira</sub>
 </p>
 
 ## 주요 프로젝트
